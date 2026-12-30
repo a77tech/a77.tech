@@ -1,6 +1,4 @@
 # Instrucciones para el agente
 
-Lee README.md. Para desplegar: edita los archivos, haz commit y `git push origin main`.
-Conserva `CNAME` y `.nojekyll`. El repositorio es público: no subas secretos ni datos personales.
-
-Estilo: fondo #0E0F11, texto #F2EEE6, acento #FFB000, tipografía monoespaciada.
+Este repositorio solo guarda el sitio compilado. No edites los archivos aquí: cambia el código en su repositorio, genera la entrega y copia el resultado.
+Conserva `CNAME` y `.nojekyll`. El repositorio es público: no subas secretos, documentos internos ni datos personales.

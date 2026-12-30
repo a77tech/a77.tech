@@ -1,0 +1,1 @@
+var e={suelo:()=>[0,2.5],onda:()=>void 0,energia:0,progreso:0,cerrar:()=>void 0,avisar:()=>void 0};export{e as t};
