@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Blog de A77 · Inteligencia artificial</title>
+<link>https://a77.tech/blog/</link>
+<atom:link href="https://a77.tech/blog/rss.xml" rel="self" type="application/rss+xml" />
+<description>Artículos sobre inteligencia artificial, modelos y agentes.</description>
+<language>es-MX</language>
+<item><title>Un modelo responde. Un agente trabaja.</title><link>https://a77.tech/blog/modelo-o-agente/</link><guid>https://a77.tech/blog/modelo-o-agente/</guid><pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate><description>La diferencia entre los dos cabe en un ciclo, y ese ciclo decide qué puedes encargarle a una máquina.</description></item>
+</channel></rss>
